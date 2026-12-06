@@ -61,3 +61,10 @@
     max-width: 100%;
   }
 }
+
+/* Same-size portrait photos in the team and former-team galleries */
+#head>div.flex-column>img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+}
